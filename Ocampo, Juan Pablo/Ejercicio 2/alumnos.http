@@ -1,0 +1,27 @@
+@url=http://localhost:3000
+
+### Crear alumno
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+  "nombre": "Lucas",
+  "notas": [8,9,10]
+}
+
+### Modificar alumno
+PUT {{url}}/alumnos/Lucas
+Content-Type: application/json
+
+{
+  "notas": [5,6,3]
+}
+
+### Consultar alumno
+GET {{url}}/alumnos/Lucas
+
+### Listado completo
+GET {{url}}/alumnos
+
+### Eliminar alumno
+DELETE {{url}}/alumnos/Lucas
