@@ -1,0 +1,25 @@
+@url=http://localhost:3000
+
+### Crear cálculo (para rectangulo)
+POST {{url}}/calculos
+Content-Type: application/json
+
+{
+  "base": 8,
+  "altura": 5
+}
+
+### Crear cálculo (para cuadrado)
+POST {{url}}/calculos
+Content-Type: application/json
+
+{
+  "base": 7,
+  "altura": 7
+}
+
+### Consultar todos los calculos
+GET {{url}}/calculos
+
+### Borrar calculo
+DELETE {{url}}/calculos/1
